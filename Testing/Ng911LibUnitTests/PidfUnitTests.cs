@@ -474,6 +474,45 @@ namespace UnitTests
             new Position(43.311, -73.422)
         };
 
+        // 7 Sep 26 PHR
+        [Fact]
+        private void Rfc5964TuplePolygonWithInterior()
+        {
+            Presence presence = DeserializePresenceObject("RFC5964TuplePolygonWithInterior.xml");
+            Assert.NotNull(presence);
+            Polygon Po = presence.tuple?.status?.geopriv?.LocationInfo?.Polygon;
+            Assert.True(Po != null, "The Polygon element is null");
+            Assert.True(Po.exterior != null, "The exterior element is null");
+
+            Assert.True(Po.interior != null, "The interior element is null");
+            Assert.True(Po.interior.Count == 1, "The interior count is wrong");
+
+            Assert.True(ValidatePositions(Po.interior[0].LinearRing.pos, Rfc5964PolygonInteriorPositions) == true,
+                "The Polygon interior positions are wrong");
+
+            string strPidf = XmlHelper.SerializePidfToString(presence);
+            Assert.True(strPidf != null, "");
+            presence = XmlHelper.DeserializeFromString<Presence>(strPidf, out Exception ex);
+            Assert.True(ex == null, "An exception occurred while deserializing the presence object.");
+
+            Po = presence.tuple?.status?.geopriv?.LocationInfo?.Polygon;
+            Assert.True(Po != null, "The Polygon element is null after deserialization");
+            Assert.True(Po.interior != null, "The interior element is null after deserialization");
+            Assert.True(Po.interior.Count == 1, "The interior count is wrong after deserialization");
+            Assert.True(ValidatePositions(Po.interior[0].LinearRing.pos, Rfc5964PolygonInteriorPositions) == true,
+                "The Polygon interior positions are wrong after deserialization");
+
+        }
+
+        private static List<Position> Rfc5964PolygonInteriorPositions = new List<Position>()
+        {
+            new Position(43.411, -73.322),
+            new Position(43.411, -73.222),
+            new Position(43.211, -73.222),
+            new Position(43.211, -73.322),
+            new Position(43.411, -73.322)
+        };
+
         [Fact]
         public void RFC5491TuplePrismLocation()
         {

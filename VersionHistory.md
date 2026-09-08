@@ -1,5 +1,11 @@
 # Version History
 
+## v2.1.0 -- 8 Sep 2026
+| Issue No. | Change Type | Description |
+|--------|--------|-------|
+| NA     | Addition | Added the Interior class to the Pidf namespace. |
+| NA     | Addition | Pidf.Polygon class -- added the interior element to support [RFC 5964](https://www.rfc-editor.org/info/rfc5964). |
+
 ## v2.0.1 -- 29 Sep 2025
 | Issue No. | Change Type | Description |
 |--------|--------|-------|

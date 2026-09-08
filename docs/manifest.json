@@ -5482,6 +5482,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Pidf.Interior.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Pidf.Interior.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Pidf.Interior",
+      "Summary": "<p sourcefile=\"api/Pidf.Interior.yml\" sourcestartlinenumber=\"1\">Class that implements the interior node XML schema for a Polygon.\nSee <a href=\"https://www.rfc-editor.org/info/rfc5964\">RFC 5964</a>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Pidf.LinearRing.yml",
       "output": {
         ".html": {

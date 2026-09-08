@@ -2,6 +2,7 @@
 //	File:	Polygon.cs												21 Jul 17 PHR
 //  Revised:    30 Nov 22 PHR -- Code cleanup for .NET 6. Added documentation
 //                comments.
+//				7 Sep 26 PHR -- Added the interior element per RFC 5964.
 /////////////////////////////////////////////////////////////////////////////////////
 
 using System.Xml;
@@ -35,5 +36,11 @@ namespace Pidf
 		/// </summary>
 		[XmlElement("exterior")]
 		public Exterior exterior = null;
+
+		/// <summary>
+		/// Gets or sets the list of interior elements. The list may be empty.
+		/// </summary>
+		[XmlElement("interior")]
+		public List<Interior> interior = new List<Interior>();
 	}
 }

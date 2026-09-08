@@ -23649,6 +23649,37 @@ references:
   commentId: F:Pidf.GeoPriv.locMethod
   fullName: Pidf.GeoPriv.locMethod
   nameWithType: GeoPriv.locMethod
+- uid: Pidf.Interior
+  name: Interior
+  href: api/Pidf.Interior.html
+  commentId: T:Pidf.Interior
+  fullName: Pidf.Interior
+  nameWithType: Interior
+- uid: Pidf.Interior.#ctor
+  name: Interior()
+  href: api/Pidf.Interior.html#Pidf_Interior__ctor
+  commentId: M:Pidf.Interior.#ctor
+  name.vb: New()
+  fullName: Pidf.Interior.Interior()
+  fullName.vb: Pidf.Interior.New()
+  nameWithType: Interior.Interior()
+  nameWithType.vb: Interior.New()
+- uid: Pidf.Interior.#ctor*
+  name: Interior
+  href: api/Pidf.Interior.html#Pidf_Interior__ctor_
+  commentId: Overload:Pidf.Interior.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Pidf.Interior.Interior
+  fullName.vb: Pidf.Interior.New
+  nameWithType: Interior.Interior
+  nameWithType.vb: Interior.New
+- uid: Pidf.Interior.LinearRing
+  name: LinearRing
+  href: api/Pidf.Interior.html#Pidf_Interior_LinearRing
+  commentId: F:Pidf.Interior.LinearRing
+  fullName: Pidf.Interior.LinearRing
+  nameWithType: Interior.LinearRing
 - uid: Pidf.LinearRing
   name: LinearRing
   href: api/Pidf.LinearRing.html
@@ -23886,6 +23917,12 @@ references:
   commentId: F:Pidf.Polygon.exterior
   fullName: Pidf.Polygon.exterior
   nameWithType: Polygon.exterior
+- uid: Pidf.Polygon.interior
+  name: interior
+  href: api/Pidf.Polygon.html#Pidf_Polygon_interior
+  commentId: F:Pidf.Polygon.interior
+  fullName: Pidf.Polygon.interior
+  nameWithType: Polygon.interior
 - uid: Pidf.Polygon.srsName
   name: srsName
   href: api/Pidf.Polygon.html#Pidf_Polygon_srsName
