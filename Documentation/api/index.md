@@ -19,6 +19,7 @@
 | Msag                   |  Data/model classes for the Master Street Address Guide (MSAG) conversion service. See Sections 4.4.1 and E.4 of NENA-STA-010.3b. |
 | Ng911CertUtils         |  Contains utility classes for building self-signed  and signed X.509 certificates that can be used for testing. These classes can build X.509 certificates that include the certificate extensions required for NG9-1-1 systems. See [Public Safety Answering Point (PSAP) Credentialing Agency (PCA) Certificate Policy](https://ng911ioc.org/wp-content/uploads/2023/03/PSAP-Credentialing-Agency-PCA-Certificate-Policy-v1.1-02-22-2023-CLEAN.pdf)     |
 | Ng911Common            | Data/model classes used by all REST/JSON schemas defined in NENA-STA-010.3b. |
+| Ng911Lib.Crypto        | Contains a utility class for performing some basic encryption and decryption functions. |
 | Ng911Lib.Utilities     | Utility classes for serializing and deserializing JSON and XML documents. |
 | NgWebSockets | Contains general purpose classes for performing communications using Web Sockets in an Ng9-1-1 application, such as the [NgWebSocketClient](~/api/NgWebSockets.NgWebSocketClient.yml) class for performing asynchronous Web Sockets communications when mutual authentication is required. |
 | Pidf                   | Data/model and utility classes for dealing with location data in NG9-1-1 applications. See [Working with PIDF-LO Data](~/articles/WorkingwithPIDF-LOData.md). |

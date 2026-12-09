@@ -5174,6 +5174,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Ng911Lib.Crypto.CryptoUtils.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Ng911Lib.Crypto.CryptoUtils.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Ng911Lib.Crypto.CryptoUtils",
+      "Summary": "<p sourcefile=\"api/Ng911Lib.Crypto.CryptoUtils.yml\" sourcestartlinenumber=\"1\">Static class that contains functions for encrypting and decrypting data.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Ng911Lib.Crypto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Ng911Lib.Crypto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Ng911Lib.Crypto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Ng911Lib.Utilities.ContentTypes.yml",
       "output": {
         ".html": {

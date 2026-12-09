@@ -1,5 +1,11 @@
 # Version History
 
+# v2.2.0 -- 8 Dec 2026
+| Issue No. | Change Type | Description |
+|--------|--------|-------|
+| NA     | Change | Changed the build target from .NET 9 to .NET 10 |
+| NA     | Addition | Added a new class called CryptoUtils. The new namespace is Ng911Lib.Crypto. |
+
 ## v2.1.0 -- 8 Sep 2026
 | Issue No. | Change Type | Description |
 |--------|--------|-------|

@@ -22249,6 +22249,114 @@ references:
   isSpec: "True"
   fullName: Ng911Common.VersionsArrayType.versions
   nameWithType: VersionsArrayType.versions
+- uid: Ng911Lib.Crypto
+  name: Ng911Lib.Crypto
+  href: api/Ng911Lib.Crypto.html
+  commentId: N:Ng911Lib.Crypto
+  fullName: Ng911Lib.Crypto
+  nameWithType: Ng911Lib.Crypto
+- uid: Ng911Lib.Crypto.CryptoUtils
+  name: CryptoUtils
+  href: api/Ng911Lib.Crypto.CryptoUtils.html
+  commentId: T:Ng911Lib.Crypto.CryptoUtils
+  fullName: Ng911Lib.Crypto.CryptoUtils
+  nameWithType: CryptoUtils
+- uid: Ng911Lib.Crypto.CryptoUtils.BuildBasicAuthHeader(System.String,System.String)
+  name: BuildBasicAuthHeader(string, string)
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_BuildBasicAuthHeader_System_String_System_String_
+  commentId: M:Ng911Lib.Crypto.CryptoUtils.BuildBasicAuthHeader(System.String,System.String)
+  name.vb: BuildBasicAuthHeader(String, String)
+  fullName: Ng911Lib.Crypto.CryptoUtils.BuildBasicAuthHeader(string, string)
+  fullName.vb: Ng911Lib.Crypto.CryptoUtils.BuildBasicAuthHeader(String, String)
+  nameWithType: CryptoUtils.BuildBasicAuthHeader(string, string)
+  nameWithType.vb: CryptoUtils.BuildBasicAuthHeader(String, String)
+- uid: Ng911Lib.Crypto.CryptoUtils.BuildBasicAuthHeader*
+  name: BuildBasicAuthHeader
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_BuildBasicAuthHeader_
+  commentId: Overload:Ng911Lib.Crypto.CryptoUtils.BuildBasicAuthHeader
+  isSpec: "True"
+  fullName: Ng911Lib.Crypto.CryptoUtils.BuildBasicAuthHeader
+  nameWithType: CryptoUtils.BuildBasicAuthHeader
+- uid: Ng911Lib.Crypto.CryptoUtils.DecryptBase64String(System.String,System.Byte[],System.Byte[])
+  name: DecryptBase64String(string, byte[], byte[])
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_DecryptBase64String_System_String_System_Byte___System_Byte___
+  commentId: M:Ng911Lib.Crypto.CryptoUtils.DecryptBase64String(System.String,System.Byte[],System.Byte[])
+  name.vb: DecryptBase64String(String, Byte(), Byte())
+  fullName: Ng911Lib.Crypto.CryptoUtils.DecryptBase64String(string, byte[], byte[])
+  fullName.vb: Ng911Lib.Crypto.CryptoUtils.DecryptBase64String(String, Byte(), Byte())
+  nameWithType: CryptoUtils.DecryptBase64String(string, byte[], byte[])
+  nameWithType.vb: CryptoUtils.DecryptBase64String(String, Byte(), Byte())
+- uid: Ng911Lib.Crypto.CryptoUtils.DecryptBase64String*
+  name: DecryptBase64String
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_DecryptBase64String_
+  commentId: Overload:Ng911Lib.Crypto.CryptoUtils.DecryptBase64String
+  isSpec: "True"
+  fullName: Ng911Lib.Crypto.CryptoUtils.DecryptBase64String
+  nameWithType: CryptoUtils.DecryptBase64String
+- uid: Ng911Lib.Crypto.CryptoUtils.DecryptString(System.Byte[],System.Byte[],System.Byte[])
+  name: DecryptString(byte[], byte[], byte[])
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_DecryptString_System_Byte___System_Byte___System_Byte___
+  commentId: M:Ng911Lib.Crypto.CryptoUtils.DecryptString(System.Byte[],System.Byte[],System.Byte[])
+  name.vb: DecryptString(Byte(), Byte(), Byte())
+  fullName: Ng911Lib.Crypto.CryptoUtils.DecryptString(byte[], byte[], byte[])
+  fullName.vb: Ng911Lib.Crypto.CryptoUtils.DecryptString(Byte(), Byte(), Byte())
+  nameWithType: CryptoUtils.DecryptString(byte[], byte[], byte[])
+  nameWithType.vb: CryptoUtils.DecryptString(Byte(), Byte(), Byte())
+- uid: Ng911Lib.Crypto.CryptoUtils.DecryptString*
+  name: DecryptString
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_DecryptString_
+  commentId: Overload:Ng911Lib.Crypto.CryptoUtils.DecryptString
+  isSpec: "True"
+  fullName: Ng911Lib.Crypto.CryptoUtils.DecryptString
+  nameWithType: CryptoUtils.DecryptString
+- uid: Ng911Lib.Crypto.CryptoUtils.EncryptString(System.String,System.Byte[],System.Byte[])
+  name: EncryptString(string, byte[], byte[])
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_EncryptString_System_String_System_Byte___System_Byte___
+  commentId: M:Ng911Lib.Crypto.CryptoUtils.EncryptString(System.String,System.Byte[],System.Byte[])
+  name.vb: EncryptString(String, Byte(), Byte())
+  fullName: Ng911Lib.Crypto.CryptoUtils.EncryptString(string, byte[], byte[])
+  fullName.vb: Ng911Lib.Crypto.CryptoUtils.EncryptString(String, Byte(), Byte())
+  nameWithType: CryptoUtils.EncryptString(string, byte[], byte[])
+  nameWithType.vb: CryptoUtils.EncryptString(String, Byte(), Byte())
+- uid: Ng911Lib.Crypto.CryptoUtils.EncryptString*
+  name: EncryptString
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_EncryptString_
+  commentId: Overload:Ng911Lib.Crypto.CryptoUtils.EncryptString
+  isSpec: "True"
+  fullName: Ng911Lib.Crypto.CryptoUtils.EncryptString
+  nameWithType: CryptoUtils.EncryptString
+- uid: Ng911Lib.Crypto.CryptoUtils.EncryptToBase64String(System.String,System.Byte[],System.Byte[])
+  name: EncryptToBase64String(string, byte[], byte[])
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_EncryptToBase64String_System_String_System_Byte___System_Byte___
+  commentId: M:Ng911Lib.Crypto.CryptoUtils.EncryptToBase64String(System.String,System.Byte[],System.Byte[])
+  name.vb: EncryptToBase64String(String, Byte(), Byte())
+  fullName: Ng911Lib.Crypto.CryptoUtils.EncryptToBase64String(string, byte[], byte[])
+  fullName.vb: Ng911Lib.Crypto.CryptoUtils.EncryptToBase64String(String, Byte(), Byte())
+  nameWithType: CryptoUtils.EncryptToBase64String(string, byte[], byte[])
+  nameWithType.vb: CryptoUtils.EncryptToBase64String(String, Byte(), Byte())
+- uid: Ng911Lib.Crypto.CryptoUtils.EncryptToBase64String*
+  name: EncryptToBase64String
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_EncryptToBase64String_
+  commentId: Overload:Ng911Lib.Crypto.CryptoUtils.EncryptToBase64String
+  isSpec: "True"
+  fullName: Ng911Lib.Crypto.CryptoUtils.EncryptToBase64String
+  nameWithType: CryptoUtils.EncryptToBase64String
+- uid: Ng911Lib.Crypto.CryptoUtils.GetBasicAuthUserNameAndPassword(System.String,System.String@,System.String@)
+  name: GetBasicAuthUserNameAndPassword(string, out string, out string)
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_GetBasicAuthUserNameAndPassword_System_String_System_String__System_String__
+  commentId: M:Ng911Lib.Crypto.CryptoUtils.GetBasicAuthUserNameAndPassword(System.String,System.String@,System.String@)
+  name.vb: GetBasicAuthUserNameAndPassword(String, String, String)
+  fullName: Ng911Lib.Crypto.CryptoUtils.GetBasicAuthUserNameAndPassword(string, out string, out string)
+  fullName.vb: Ng911Lib.Crypto.CryptoUtils.GetBasicAuthUserNameAndPassword(String, String, String)
+  nameWithType: CryptoUtils.GetBasicAuthUserNameAndPassword(string, out string, out string)
+  nameWithType.vb: CryptoUtils.GetBasicAuthUserNameAndPassword(String, String, String)
+- uid: Ng911Lib.Crypto.CryptoUtils.GetBasicAuthUserNameAndPassword*
+  name: GetBasicAuthUserNameAndPassword
+  href: api/Ng911Lib.Crypto.CryptoUtils.html#Ng911Lib_Crypto_CryptoUtils_GetBasicAuthUserNameAndPassword_
+  commentId: Overload:Ng911Lib.Crypto.CryptoUtils.GetBasicAuthUserNameAndPassword
+  isSpec: "True"
+  fullName: Ng911Lib.Crypto.CryptoUtils.GetBasicAuthUserNameAndPassword
+  nameWithType: CryptoUtils.GetBasicAuthUserNameAndPassword
 - uid: Ng911Lib.Utilities
   name: Ng911Lib.Utilities
   href: api/Ng911Lib.Utilities.html
